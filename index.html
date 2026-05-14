@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>Worm Clicker Evolution</title>
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🪱 Worm Clicker Evolution</h1>
+
+  <div class="stats">
+    <div class="card">
+      <p>💰 Монеты</p>
+      <h2 id="coins">0</h2>
+    </div>
+
+    <div class="card">
+      <p>👆 Тапы</p>
+      <h2 id="taps">0</h2>
+    </div>
+  </div>
+
+  <div class="worm-zone">
+    <img src="assets/worm.svg" id="worm" class="worm stage-1">
+  </div>
+
+  <div class="info">
+    <p>🧬 Эволюция: <span id="stage">1</span></p>
+    <p>⚡ Энергия: <span id="energy">100</span></p>
+    <p>🚀 Следующая стадия: <span id="nextStage">1000</span></p>
+  </div>
+
+  <div class="buttons">
+    <button id="upgradeTap">⬆️ Улучшить тап</button>
+    <button id="buyAuto">🤖 Купить автокликер</button>
+    <button id="dailyBtn">🎁 Daily Reward</button>
+    <button id="runnerBtn">🏃 Runner Mini Game</button>
+  </div>
+
+  <div class="leaderboard">
+    <h3>🏆 Leaderboard</h3>
+    <ul id="leaderboardList"></ul>
+  </div>
+
+  <canvas id="runnerCanvas" width="360" height="180"></canvas>
+
+</div>
+
+<script type="module" src="js/firebase.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
